@@ -1,0 +1,3 @@
+# Crypto Game
+## Description
+This game is about seeing who can make the most money trading crypto currencies.  Each user will be able start out with $5 million dollars. You will also have the opportunity to leverage your portfolio.  They leverage will be 5:1.  You have opportunity to borrow $25 million.  You will have to pay borrowing cost and a bank could start making calls if you lose money.  Each day we will calculate daily P/L.  There will be weekly, monthly, and Yearly P/L.  You have a change to be the top dog in each P/L category. The interest rate will be set daily.  It will be based on 365 days.  For the first version of the game you will not be able to short any currencies. Though I do plan to introduce that in a later version.
