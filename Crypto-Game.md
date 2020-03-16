@@ -5,7 +5,7 @@ This game is about seeing who can make the most money trading crypto currencies.
 ### Case 1 New user
 * User will setup a new account.  Need to include username, first name, last name, password, and a comment about themselves.
 * A bank account will be setup with $25 million.  This will be in USD (US Dollars) currency.  This is an interest bearing account. Each day your account will get interest.
-### User Does not trade by gets interst
+### Case 2 User Does not trade by gets interest
 * User has $25 million in USD account.
 * Interest rate is 1.25 %
 * Interest is 25,000,000 * 1/365 * 0.0125 = $856.16
