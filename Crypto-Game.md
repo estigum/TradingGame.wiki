@@ -11,3 +11,7 @@ This game is about seeing who can make the most money trading crypto currencies.
 * Interest is 25,000,000 * 1/365 * 0.0125 = $856.16
 * This will be deposited in USD account.  The balance is 25,000,856.16
 * User is now ready to trade
+### Case 3 User buys 500 Bitcoin not on margin.  The price is $5,267 per Bitcoin. First buy of Bitcoin
+* That works out to $2,633,500
+* Current USD balance $25,000,000. Modify for purchase.  New balance is $22,366,500
+* Create new BTC acount. Balance is 500
