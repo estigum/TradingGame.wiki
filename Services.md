@@ -7,3 +7,8 @@
 * * AddUser()
 * * * Parameters:
 * * * * UserName
+* * * * FullName
+* * * * Password
+* * * * Comment
+* * * Return Value: (If it can't add user it will throw an exception)
+* * * * User
