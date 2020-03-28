@@ -10,10 +10,17 @@
 * * * * FullName
 * * * * Password
 * * * * Comment
-* * * Return Value: (If it can't add user it will throw an exception)
+* * * * CreatedBy
+* * * Return Value: (If it can't add user it will throw an exception. If it can't add user it will throw exception)
 * * * * User
 * * GetUser()
 * * * Parameters:
 * * * * UserName
 * * * Return Value: (If it can't find user it will return None)
+* * * * User
+* * ModifyUser()
+* * * Parameters
+* * * * User
+* * * * LastUpdatedBy
+* * * Return Value: (If it can't find user it will throw an exception.  If it can't update user it will throw exception)
 * * * * User
