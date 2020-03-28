@@ -8,6 +8,7 @@
 * * FullName
 * * Password
 * * Comment (This is to tell you a little bit about the user)
+* * Status
 * * CreatedAt
 * * CreatedBy
 * * LastUpdatedAt
@@ -15,9 +16,11 @@
 ### Account
 * Description: This keeps track of a single currency for a given user 
 * Fields
+* * AccountId
 * * UserId
 * * Currency
 * * Amount
+* * Status
 * * CreatedAt
 * * CreatedBy
 * * LastUpdatedAt
@@ -25,8 +28,7 @@
 ### AccountTransaction
 * Description: This is a deposit issued for a user for a given currency
 * Fields
-* * UserId
-* * Currency
+* * AccountId
 * * TranType (Deposit, Withdrawal)
 * * Amount
 * * CreatedAt
@@ -34,8 +36,21 @@
 ### Loan
 * Description : This keeps loan information for a given user and currency
 * Fields
+* * LoanId
 * * UserId
 * * Currency
+* * Status
 * * Amount
-
-### AccountManagement
+* * Interest
+* * CreatedAt
+* * CreatedBy
+* * LastUpdatedAt
+* * LastUpdatedBy
+### LoanTransaction
+* Description: This will is interest, payment
+* Fields
+* * LoanId
+* * Amount
+* * Type
+* * CreatedAt
+* * CreatedBy 
