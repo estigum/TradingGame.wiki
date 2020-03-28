@@ -11,7 +11,7 @@
 * That works out to $2,633,500
 * Current USD balance $25,000,000. Modify for purchase.  New balance is $22,366,500
 * Create new BTC acount. Balance is 500
-## Use Case 4 - Margin call - Margin must be 30 %
+## Use Case 4 - Margin call - Margin maintenance 30 %
 * User buys 30,000 BTC.  User puts up $15,000 and borrows $15,000 on margin.
 * * BTC Price : $6,200 - Total BTC: 4.838701
 * * BTC Price drops to $4,000. USD value is $19,354.80
