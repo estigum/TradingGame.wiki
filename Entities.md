@@ -1,6 +1,6 @@
 # Entities in the system
 ## User Entities
-### CryptoUser
+### User
 * UserId
 * UserName
 * FullName
