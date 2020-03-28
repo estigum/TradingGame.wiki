@@ -1,4 +1,3 @@
-# Trading Game
 ## Overview
 This is about seeing how much money you can make while trading.   We will start in the first phase just letting the user trade crypto currencies.  We will use real prices.  Each user in the game will start with 25,000,000 million virtual dollars.   A twist on this game is that we are going to allow users to use leverage of 5:1. So if you want place a bet for $1 million on some crypto currency you can borrow $5 million.  You will have to pay interest and there will be margin calls.  Why are using leverage in the game?  It makes it much more exciting.  You can take greater risk.  There is a possibility to make a lot or lose a lot of money.  As you accumulate more money you will be able to take on greater leverage.  We will be calculating P/L on a daily basis. So there will be winners for the day, month, and year.  It is still to be determined what the prizes will be.
 ## Rules
