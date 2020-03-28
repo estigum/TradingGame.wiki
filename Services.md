@@ -12,3 +12,8 @@
 * * * * Comment
 * * * Return Value: (If it can't add user it will throw an exception)
 * * * * User
+* * GetUser()
+* * * Parameters:
+* * * * UserName
+* * * Return Value: (If it can't find user it will return None)
+* * * * User
