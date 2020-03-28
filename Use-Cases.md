@@ -1,4 +1,3 @@
-# Use Cases
 ## Use Case 1 New user
 * User will setup a new account.  Need to include username, first name, last name, password, and a comment about themselves.
 * A bank account will be setup with $25 million.  This will be in USD (US Dollars) currency.  This is an interest bearing account. Each day your account will get interest.
