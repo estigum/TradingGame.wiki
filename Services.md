@@ -4,7 +4,7 @@
 * Data
 * * UserList - This will keep all users
 * Methods
-* * AddUser()
+* * Add()
 * * * Parameters:
 * * * * UserName
 * * * * FullName
@@ -13,16 +13,22 @@
 * * * * CreatedBy
 * * * Return Value: (If it can't add user it will throw an exception. If it can't add user it will throw exception)
 * * * * User
-* * GetUser()
+* * Get()
 * * * Parameters:
 * * * * UserName
 * * * Return Value: (If it can't find user it will return None)
 * * * * User
-* * ModifyUser()
-* * * Parameters
+* * Modify()
+* * * Parameters:
 * * * * User
 * * * * LastUpdatedBy
 * * * Return Value: (If it can't find user it will throw an exception.  If it can't update user it will throw exception)
 * * * * User
+* * Delete()
+* * * Parameters:
+* * * * UserName
+* * * * LastUpdatedBy
+* * * Return Value: (If it can't find user it will throw an exception. If it can't delete user it will throw exception)
+* * * * True/False
 ### AccountManagement
 * Description: This will manage all accounts for all users.  All their currency accounts.
