@@ -24,3 +24,5 @@
 * * * * LastUpdatedBy
 * * * Return Value: (If it can't find user it will throw an exception.  If it can't update user it will throw exception)
 * * * * User
+### AccountManagement
+* Description: This will manage all accounts for all users.  All their currency accounts.
