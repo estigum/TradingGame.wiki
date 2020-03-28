@@ -22,11 +22,12 @@
 * * CreatedBy
 * * LastUpdatedAt
 * * LastUpdatedBy
-### Deposit
+### AccountTransaction
 * Description: This is a deposit issued for a user for a given currency
 * Fields
 * * UserId
 * * Currency
+* * TranType (Deposit, Withdrawal)
 * * Amount
 * * CreatedAt
 * * CreatedBy
