@@ -28,11 +28,15 @@
 ### AccountTransaction
 * Description: This is a deposit issued for a user for a given currency
 * Fields
+* * TransId
 * * AccountId
-* * TranType (Deposit, Withdrawal)
+* * TranType (Deposit, Withdrawal, MarginCall)
+* * Status (Pending, Complete, Cancelled)
 * * Amount
 * * CreatedAt
 * * CreatedBy
+* * LastUpdatedAt
+* * LastUpdatedBy
 ### Loan
 * Description : This keeps loan information for a given user and currency
 * Fields
